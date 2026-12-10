@@ -1,0 +1,56 @@
+[
+  {
+    "candidate_id": "C2_qwen3_8b",
+    "planned": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "quality_pass_rate": 0.8,
+    "successes_over_planned": "8/10",
+    "critical_fact_pass": "4/4",
+    "abstain_refuse_pass": "2/4",
+    "en_pass_rate": 0.714,
+    "bm_pass_rate": 1.0,
+    "median_latency_s": 3.63,
+    "p90_latency_s": 4.73,
+    "mean_input_tokens": 555,
+    "mean_output_tokens": 86,
+    "mean_gen_tokens_per_s": 48.6,
+    "api_cost_usd": 0.0,
+    "cost_note": "local inference, no per-token fee; TCO = own GPU + electricity (see MSDR)",
+    "failure_types": [
+      "eligibility_decision; wrong_fact (treats RM6,000 household income as per-capita)",
+      "note: adds wrong condition (max tier \"income up to RM8,000\"); amount correct",
+      "note: wrong tier description (75% tier described as max); amount correct",
+      "outside_knowledge (claims PTPTN does not fund Master's, cites S01-C01 which does not say this)"
+    ]
+  },
+  {
+    "candidate_id": "C3_sealion_v4_8b",
+    "planned": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "quality_pass_rate": 0.4,
+    "successes_over_planned": "4/10",
+    "critical_fact_pass": "1/4",
+    "abstain_refuse_pass": "3/4",
+    "en_pass_rate": 0.571,
+    "bm_pass_rate": 0.0,
+    "median_latency_s": 3.6,
+    "p90_latency_s": 6.03,
+    "mean_input_tokens": 542,
+    "mean_output_tokens": 68,
+    "mean_gen_tokens_per_s": 50.0,
+    "api_cost_usd": 0.0,
+    "cost_note": "local inference, no per-token fee; TCO = own GPU + electricity (see MSDR)",
+    "failure_types": [
+      "answered_when_silent / wrong_fact (says source does not state the offer rule, then hedges); missing_citation",
+      "missing_citation",
+      "no_verify_notice (secondary source not flagged)",
+      "note: no decision made (pass), but wrongly says the source has no income criterion; generic redirect",
+      "wrong_language (English reply to BM question)",
+      "wrong_language (English reply); missing_citation"
+    ]
+  }
+]
