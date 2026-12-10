@@ -97,7 +97,7 @@ Smoke test (`python src/week5_eval.py smoke`, item E01, 10 Dec 2026 16:20, not c
 | Mean input / output tokens; generation speed | 555 / 86; 48.6 tok/s | 542 / 68; 50.0 tok/s | – |
 | Cost | US$0 API; ≈ 0.02 kWh per 100 queries | US$0 API; ≈ 0.02 kWh per 100 queries | ≈ US$0.12 per 100 q (EV2, estimate) |
 
-Electricity estimate: 180 W (RTX 5060 Ti board power, assumed at full load, **N.V.**) × total inference time per 10 items (C2 39.5 s, C3 40.9 s) × 10. At an assumed tariff of RM0.50/kWh (**N.V.**), that is ≈ RM0.01 per 100 queries. This excludes idle power, the GPU purchase and maintenance, so it is **not** full TCO.
+Electricity estimate: 180 W (RTX 5060 Ti board power, assumed at full load, **N.V.**) × total inference time per 10 items (C2 39.5 s, C3 40.9 s) × 10. At the TNB domestic General Tariff of 44.43 sen/kWh (energy 27.03 + capacity 4.55 + network 12.85 sen/kWh, for usage ≤ 1,500 kWh/month; excludes AFA, incentives and retail charge), that is ≈ RM0.009 per 100 queries. This excludes idle power, the GPU purchase and maintenance, so it is **not** full TCO.
 
 **Acceptance check**
 
